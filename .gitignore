@@ -1,3 +1,6 @@
 speech_test
+speech_example
+vowel_example
 *.o
 *.out
+*.wav

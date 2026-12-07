@@ -42,7 +42,12 @@ int main(void) {
 
 ```sh
 make test
+make examples
 ```
+
+## Reference
+
+See [PHONEMES.md](PHONEMES.md) for the complete ARPAbet phoneme table and DSL syntax.
 
 ## License
 
